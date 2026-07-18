@@ -126,4 +126,4 @@ Built while learning Python automation and AI integration beyond a tutorial base
 
 ## Status
 
-✅ Version 1 complete — building toward an MS in AI/ML (Germany, 2027 intake).
+✅ Version 1 complete — building toward an MS in AI/ML .
